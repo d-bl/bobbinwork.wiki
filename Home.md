@@ -4,10 +4,13 @@ A picture says more than a thousands words:
 
 ![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/screenshot.png)
 
-* [diagrams.zip](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/diagrams.zip)
-the XML files contain input for the application, the corresponding PNG files are previews
 * [user guide.zip](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/wikispaces-20140922-HTML.zip)
 HTML files exported from the former [wikispace](http://bobbinwork.wikispaces.com/) sorry, the pages still have the wrong absolute links
+* releases (.jar files)
+  * [dec 2011](http://web.archive.org/web/20120907093429/http://code.google.com/p/bobbinwork/downloads/detail?name=BwDiagrams-rel-2.1.711.jar&can=2&q=) external examples, [GPL-v3](http://www.gnu.org/licenses/gpl.html) license
+  * [feb 2008](http://web.archive.org/web/20150315115301/https://code.google.com/p/bobbinwork/downloads/detail?name=bwViewer.jar&can=2&q=) restrictive license but embedded examples
+* [diagrams.zip](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/diagrams.zip)
+the XML files contain input for the application for sample diagrams, the corresponding PNG files are previews
 
 # Why #
 
