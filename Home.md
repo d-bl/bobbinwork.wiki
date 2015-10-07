@@ -25,13 +25,11 @@ The BobbinWork approach closely follows how a lace maker learns and applies the 
     * generate a sequence of screen shots of the diagrams. Other tools can turn these screen shots in animated gifs or interactive slide shows.
 
 # In practice #
-
-The polar grid generator is not yet integrated. It allows for stitches with a constant shape, not high at the inside and wide at the outside.
-
-The main application can't yet:
+It can't:
   * add pairs nor throw them out again
   * make knots nor sewings
   * let you drag and drop stitches around
+
 it can:
   * construct basic and complex stitches from cross and twist
   * apply stitches in simple and complex grounds
