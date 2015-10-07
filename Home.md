@@ -4,7 +4,7 @@ A picture says more than a thousands words:
 
 ![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/screenshot.png)
 
-* [user guide.zip](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/wikispaces-20140922-HTML.zip): HTML files exported from the former [wikispace](http://bobbinwork.wikispaces.com/) sorry, the pages still have the wrong absolute links
+* [user guide](http://jo-pol.github.io/bobbinwork/), rescued from the former [wikispace](http://bobbinwork.wikispaces.com/), feel free to copy improved content into this wiki
 * [archived](http://web.archive.org/web/20120907093614/http://code.google.com/p/bobbinwork/downloads/list?can=1&q=&colspec=Filename+Summary+Uploaded+ReleaseDate+Size+DownloadCount) releases
 * [diagrams.zip](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/diagrams.zip):
 the PNG files are previews of the corresponding XML files when pasted into the application
