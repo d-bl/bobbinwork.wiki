@@ -116,3 +116,23 @@ Rotate east and and south together around north and return (rotatedEast.x < nort
 Calculate a line through east perpendicular on north-south and do something with the direction of both lines?<br>
 <br>
 Would <code>java.awt.geom.AffineTransform</code> and/or <code>java.awt.Graphics2D</code> be useful?
+
+<!-- Start of StatCounter Code for Default Guide -->
+<script type="text/javascript">
+var sc_project=10867011; 
+var sc_invisible=0; 
+var sc_security="d3262d02"; 
+var scJsHost = (("https:" == document.location.protocol) ?
+"https://secure." : "http://www.");
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="shopify
+analytics ecommerce tracking"
+href="http://statcounter.com/shopify/" target="_blank"><img
+class="statcounter"
+src="http://c.statcounter.com/10867011/0/d3262d02/0/"
+alt="shopify analytics ecommerce
+tracking"></a></div></noscript>
+<!-- End of StatCounter Code for Default Guide -->
