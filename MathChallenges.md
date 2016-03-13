@@ -1,6 +1,6 @@
 The basic idea to draw thread diagrams is drawing small curved segments of lines. A shadow for each segment creates the over/under effect. A shadow with a colour identical to the background creates the traditional diagrams:
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/shadow.PNG)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/shadow.PNG)
 
 
 
@@ -28,18 +28,18 @@ The following code snippet shows how to define the Bezier curves of a half stitc
 </stitch>
 ```
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/ttc.PNG)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/ttc.PNG)
 
 Combining two of such twists and a cross, would result in the left diagram. The right versions shows what happens when the program knows how to make the ends meet. But just making the ends meet is not sufficient. The "shadow" still shows a gap.
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/basics.PNG)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/basics.PNG)
 
 As shown in the picture above, not only the black end and red start should be on the same spot, but they should also be on a straight line with black c2 and red c1. That might be a smaller challenge than extending the ends discussed above. But it adds to the tension challenge discussed below.
 
 # Tension #
 In this example of a striped Vierge ground, the drunken coloured lines show that the program doesn't know how to tension the threads.
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/drunken.PNG)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/drunken.PNG)
 
 After making the segment ends meet and put the control points in a straight line as described above. Subsequently the line/thread should be flattened/tensioned. This flattening process has some restrictions:
 
@@ -54,12 +54,12 @@ Selecting threads has an obvious bug. The current strategy is drizzling into the
 
 # Highlighting (groups of) stitches #
 
-(a) ![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/high-lights.PNG)
-(b) ![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/highlight-complication.PNG)
+(a) ![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/high-lights.PNG)
+(b) ![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/highlight-complication.PNG)
 
 In the images above, the yellow areas are the bounding polygons of a group of stitches, used to highlight them. The coloured dots show the start points and end points of the selected group of stitches that define the polygon. That is a quick and dirty solution. It usually works when just drawing grounds. But the polygon in (a) should extend to the left and the polygon in (b) should extend at the top. Stitches chained to a moon slice would be even worse.
 
-The green dots are the ```ins```, the reds the ```outs``` of [Connectors.java](https://github.com/jo-pol/bobbinwork/blob/master/src/main/java/nl/BobbinWork/diagram/model/Connectors.java)
+The green dots are the ```ins```, the reds the ```outs``` of [Connectors.java](https://github.com/d-bl/bobbinwork/blob/master/src/main/java/nl/BobbinWork/diagram/model/Connectors.java)
 
 The improved approach below adds dots between the green and red dots. That should improve (a). However we need additional points between the green dots in (b). So I'm afraid we have to store the polygon in a field, and merge them in the method connect.<br>
 The stored polygons should reflect changes made by setNext in Connectors.connect<br>
@@ -76,7 +76,7 @@ and store the result with the parent.<br>
 Using polygons is more complex than rectangular bounding boxes, but rectangles would cause overlap.<br>
 We can't use overlap when drizzling down the tree to find which thread is pointed at.<br>
 <br>
-<a href='https://raw.githubusercontent.com/jo-pol/bobbinwork/master/src/nl/BobbinWork/diagram/model/Connectors.java?r=244'>https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/master/src/nl/BobbinWork/diagram/model/Connectors.java?r=244</a>
+<a href='https://raw.githubusercontent.com/d-bl/bobbinwork/master/src/nl/BobbinWork/diagram/model/Connectors.java?r=244'>https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/master/src/nl/BobbinWork/diagram/model/Connectors.java?r=244</a>
 implements an improvement at stitch level. It tries to use control points too, but needs the following changes:<br>
 <pre><code>addPoint(b.getStart(), a.getEnd(),rights,b.getC1());<br>
 addPoint(b.getStart(), a.getEnd(),rights,a.getC2());<br>

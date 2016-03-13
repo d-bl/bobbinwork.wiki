@@ -4,12 +4,12 @@ The figures below inspired the approximation (no need to be exact) of `t`. The f
 
 The basic idea for calculation: the ratio of the distances of the end points to both control points. Just `r1/(r1+r4)` is too simple as thus the direction would play no role.
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/Divide.gif)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/Divide.gif)
 
 Inspiration for the correction:
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/divide2.png)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/divide2.png)
 
 The following diagram illustrates the variables used in further calculations.
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/bezier/Casteljau.png)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/bezier/Casteljau.png)

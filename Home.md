@@ -2,11 +2,11 @@
 
 A picture says more than a thousands words:
 
-![](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/images/screenshot.png)
+![](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/images/screenshot.png)
 
-* [user guide](http://jo-pol.github.io/bobbinwork/), rescued from the former [wikispace](http://bobbinwork.wikispaces.com/), feel free to copy improved content into this wiki
+* [user guide](http://d-bl.github.io/bobbinwork/), rescued from the former [wikispace](http://bobbinwork.wikispaces.com/), feel free to copy improved content into this wiki
 * [archived](http://web.archive.org/web/20120907093614/http://code.google.com/p/bobbinwork/downloads/list?can=1&q=&colspec=Filename+Summary+Uploaded+ReleaseDate+Size+DownloadCount) releases
-* [diagrams.zip](https://raw.githubusercontent.com/wiki/jo-pol/bobbinwork/diagrams.zip):
+* [diagrams.zip](https://raw.githubusercontent.com/wiki/d-bl/bobbinwork/diagrams.zip):
 the PNG files are previews of the corresponding XML files when pasted into the application
 
 # Why #
